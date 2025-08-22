@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página com Sobre Mim</title>
+    <link rel="stylesheet" href="lima.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <h1 class="titulo">Minha Página</h1>
+        <p>Uma demonstração de HTML e CSS com rolagem suave</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#inicio">Home</a></li>
+            <li><a href="#sobre-mim">Sobre</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section id="inicio">
+            <h2>Bem-vindo à minha página</h2>
+            <p>Esta é uma página para demonstrar o uso de <strong>HTML e CSS.</strong><br>Estou testando tags e funcionalidades de rolagem suave.</p>
+            <img src="https://cursosgratuitos.pro.br/wp-content/uploads/2017/02/logo_senai-768x768.png" alt="Logo do Senai" width="200">
+            
+            <section id="sobre-mim">
+                <h2>Sobre Mim</h2>
+                <p>Olá! Meu nome é <span class="destaque">Miguel Sella</span> e sou um desenvolvedor web que gosta de criar varias experiências digitais incríveis.</p>
+                <p>Estou aprendendo a programar <strong>HTML</strong> e <strong>CSS</strong> mas com o curto periodo de aprendizado que tenho ja tenho capacidade de criar sites bem estruturados.</p>
+                <p>Estou sempre aberto a novos desafios e oportunidades de colaboração. Se você tem um projeto em mente, vamos conversar!</p>
+                <p>No futuro espero conseguir fazer cursos de Front-end que podem me ajudar a seguir uma desejada carreira.</p>
+            </section>
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 Minha Página. Todos os direitos reservados.</p>
+        </footer>
+    </main>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70, 
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
